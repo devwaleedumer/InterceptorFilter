@@ -1,0 +1,68 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="container mt-4">
+    <div class="card">
+
+        <div class="card-header">
+            <h1 class="card-title">Product Form</h1>
+        </div>
+
+        <div class="card-body">
+
+            <div id="errors" class="text-danger mb-3"></div>
+
+            <div class="form-group mb-2">
+                <label class="form-label" for="id">Id</label>
+                <input name="id" type="number" id="id" class="form-control" />
+            </div>
+
+            <div class="form-group mb-2">
+                <label class="form-label" for="name">Name</label>
+                <input name="name" id="name" type="text" class="form-control" />
+            </div>
+
+            <div class="form-group mb-2">
+                <label class="form-label" for="description">Description</label>
+                <textarea name="description" id="description" class="form-control"></textarea>
+            </div>
+
+            <div class="form-group mb-2">
+                <label class="form-label" for="price">Price</label>
+                <input name="price" type="number" step="0.01" id="price" class="form-control" />
+            </div>
+
+            <div class="form-group mb-2">
+                <label class="form-label" for="stockQuantity">Stock Quantity</label>
+                <input name="stockQuantity" type="number" id="stockQuantity" class="form-control" />
+            </div>
+
+        </div>
+
+        <div class="card-footer d-flex gap-2">
+            <button id="submitForm" type="button" class="btn btn-primary">
+                Submit As Form
+            </button>
+
+            <button id="submitJson" type="button" class="btn btn-info">
+                Submit As JSON
+            </button>
+
+            <button id="submitQuery" type="button" class="btn btn-dark">
+                Submit As Query
+            </button>
+        </div>
+    </div>
+
+    <div class="mt-4">
+       <div class="d-flex justify-content-between align-content-center mb-2">
+            <h4>Formatted JSON Response</h4>
+            <button id="clearBtn" class="btn btn-dark">Clear</button>
+       </div>
+
+        <pre id="jsonOutput"
+             class="bg-dark text-light p-3 rounded"
+             style="min-height:200px;"></pre>
+    </div>
+</div>
